@@ -2,10 +2,10 @@
 
 ## 書籍與範例
 
-| 書名 | 可以動手做什麼 | 從哪裡開始 |
+| 書名 | 書籍的介紹 | 從哪裡開始 |
 | --- | --- | --- |
-| 《我阿嬤都比你會測試》<br><a href="https://www.tenlong.com.tw/products/9786264144476"><img src="https://raw.githubusercontent.com/grandma-test-lab/grandma-tests-better/master/Resources/first-edition-cover.jpg" alt="《我阿嬤都比你會測試》封面，前往天瓏購書" width="140"></a> | 以購物車為例，選出值得測的商品數量，寫出每種情況的預期結果。 | [各章範例](https://github.com/grandma-test-lab/grandma-tests-better) · [到天瓏購書](https://www.tenlong.com.tw/products/9786264144476) |
-| 《阿嬤，這次讓 AI 測試就好！》 | 在 Food Grandma 完成一筆訂餐，比較自己寫的測試和 Playwright Agent 產生的版本。 | [執行範例](https://github.com/grandma-test-lab/food-grandma-playwright) · [體驗訂餐](https://food-grandma-demo.dev/) |
+| 《我阿嬤都比你會測試》<br><a href="https://www.tenlong.com.tw/products/9786264144476"><img src="https://raw.githubusercontent.com/grandma-test-lab/grandma-tests-better/master/Resources/first-edition-cover.jpg" alt="《我阿嬤都比你會測試》封面，前往天瓏購書" width="140"></a> | 使用生活化的實例，讓你了解測試思維、自動化測試與 AI 協同。 | [各章範例](https://github.com/grandma-test-lab/grandma-tests-better) · [到天瓏購書](https://www.tenlong.com.tw/products/9786264144476) |
+| 《阿嬤，這次讓 AI 測試就好！》<br><img src="./images/ai-testing-concept.jpg" alt="《阿嬤，這次讓 AI 測試就好！》暫定封面" width="140"><br>尚未出版 | 透過設計模式，讓 AI 撰寫可維護的測試程式碼。 | [執行範例](https://github.com/grandma-test-lab/food-grandma-playwright) · [體驗訂餐](https://food-grandma-demo.dev/) |
 
 ## 找 Bug 挑戰
 
